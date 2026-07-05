@@ -1,0 +1,978 @@
+{
+  "instance": {
+    "name": "Unidad Educativa Particular Los Alpes",
+    "slug": "losalpes",
+    "officialUrl": "https://losalpes.anvetcard.com",
+    "type": "legacy-anvetcard",
+    "category": "Institución educativa",
+    "status": "approved_final_json"
+  },
+  "brand": {
+    "commercialName": "Unidad Educativa Particular Los Alpes",
+    "shortName": "Los Alpes",
+    "slogan": "Alpinos de corazón, porque siempre estamos en acción",
+    "description": "Unidad Educativa Particular Los Alpes es una institución educativa de Ibarra que promueve una formación integral basada en valores, excelencia académica, metodologías activas, inglés intensivo y acompañamiento psicopedagógico.",
+    "logo": "/assets/images/logo.png",
+    "profileImage": "/assets/images/profile/profile.jpg",
+    "sharedImage": "/assets/images/shared.png",
+    "qrImage": "/assets/images/qrcode.png",
+    "profileImageSource": "Mismo logo institucional",
+    "sharedImageSource": "Mismo logo institucional"
+  },
+  "profile": {
+    "exportName": "profileData",
+    "name": "Unidad Educativa Particular Los Alpes",
+    "title": "Institución educativa particular en Ibarra",
+    "description": "Formamos estudiantes con valores, autonomía, pensamiento crítico y visión de futuro, mediante una educación cálida, activa, inclusiva y transformadora.",
+    "image": "/assets/images/profile/profile.jpg",
+    "website": "https://losalpes.edu.ec/"
+  },
+  "contact": {
+    "exportName": "contactsData",
+    "phoneVisual": "0991655480",
+    "secondaryPhoneVisual": "0994744831",
+    "phoneInternational": "+593991655480",
+    "secondaryPhoneInternational": "+593994744831",
+    "whatsappInternational": "593991655480",
+    "secondaryWhatsappInternational": "593994744831",
+    "email": "eplosalpes@losalpes.edu.ec",
+    "address": "Juan José Páez y Virginia Pérez, Ibarra, Ecuador",
+    "secondaryAddress": "Salvador Dalí y Leonardo Da Vinci, Ibarra, Ecuador",
+    "hours": "Jornada matutina",
+    "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=Juan%20Jos%C3%A9%20P%C3%A1ez%20y%20Virginia%20P%C3%A9rez%2C%20Ibarra%2C%20Ecuador",
+    "items": [
+      {
+        "type": "phone",
+        "icon": "/assets/icons/call.png",
+        "text": "Llamar",
+        "action": "tel:+593991655480"
+      },
+      {
+        "type": "email",
+        "icon": "/assets/icons/email.png",
+        "text": "Email",
+        "action": "mailto:eplosalpes@losalpes.edu.ec"
+      },
+      {
+        "type": "location",
+        "icon": "/assets/icons/location.png",
+        "text": "Ubicación",
+        "address": "Juan José Páez y Virginia Pérez, Ibarra, Ecuador",
+        "hours": "Jornada matutina",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=Juan%20Jos%C3%A9%20P%C3%A1ez%20y%20Virginia%20P%C3%A9rez%2C%20Ibarra%2C%20Ecuador"
+      },
+      {
+        "type": "whatsapp",
+        "icon": "/assets/icons/whatsapp.png",
+        "text": "WhatsApp",
+        "action": "https://wa.me/593991655480?text=Hola,%20deseo%20recibir%20informaci%C3%B3n%20sobre%20la%20Unidad%20Educativa%20Particular%20Los%20Alpes."
+      }
+    ]
+  },
+  "socialLinks": {
+    "exportName": "socialLinks",
+    "items": [
+      {
+        "type": "facebook",
+        "icon": "facebook.png",
+        "url": "https://www.facebook.com/share/1CjmS6XPZE/",
+        "text": "Facebook"
+      },
+      {
+        "type": "tiktok",
+        "icon": "tiktok.png",
+        "url": "https://www.tiktok.com/@los_alpes_ibarra_tiopato?_r=1&_t=ZS-95hRGNexiL4",
+        "text": "TikTok"
+      },
+      {
+        "type": "youtube",
+        "icon": "youtube.png",
+        "url": "https://youtube.com/@alpes2024?si=37IeOnKHxET7iGtb",
+        "text": "YouTube"
+      }
+    ]
+  },
+  "products": {
+    "exportName": "servicesItems",
+    "items": [
+      {
+        "title": "Estimulación Temprana",
+        "type": "image",
+        "image": "/assets/images/services/estimulacion.jpg",
+        "description": [
+          "Acompañamiento educativo para los primeros años de vida",
+          "Actividades diseñadas para fortalecer habilidades cognitivas",
+          "Estimulación del lenguaje, motricidad y socialización",
+          "Ambiente seguro, afectivo y adaptado a cada edad",
+          "Desarrollo progresivo de autonomía y confianza",
+          "Base sólida para el ingreso a la etapa escolar"
+        ],
+        "highlight": "Primeros pasos educativos con amor, seguridad y propósito"
+      },
+      {
+        "title": "Educación Inicial",
+        "type": "image",
+        "image": "/assets/images/services/inicial.jpg",
+        "description": [
+          "Formación integral para niños y niñas de Inicial 1 y 2",
+          "Aprendizaje mediante experiencias significativas y juego guiado",
+          "Desarrollo emocional, social, comunicativo y motriz",
+          "Acompañamiento cercano de docentes comprometidos",
+          "Fortalecimiento de hábitos, valores y convivencia",
+          "Preparación progresiva para la Educación General Básica"
+        ],
+        "highlight": "Una etapa inicial cálida, activa y transformadora"
+      },
+      {
+        "title": "Educación Básica",
+        "type": "image",
+        "image": "/assets/images/services/basica.jpg",
+        "description": [
+          "Proceso académico orientado al desarrollo integral del estudiante",
+          "Metodologías activas basadas en participación y pensamiento crítico",
+          "Formación en valores, responsabilidad y sana convivencia",
+          "Acompañamiento académico y psicopedagógico permanente",
+          "Desarrollo de habilidades comunicativas, lógicas y creativas",
+          "Preparación para nuevos retos escolares y personales"
+        ],
+        "highlight": "Aprendizaje significativo para formar estudiantes seguros y autónomos"
+      },
+      {
+        "title": "Inglés Intensivo",
+        "type": "image",
+        "image": "/assets/images/services/ingles.jpg",
+        "description": [
+          "Inglés intensivo en todos los niveles educativos",
+          "Desarrollo progresivo de comprensión y expresión oral",
+          "Fortalecimiento de vocabulario, escucha, lectura y escritura",
+          "Actividades comunicativas adaptadas a la edad del estudiante",
+          "Preparación para desenvolverse en contextos globales",
+          "Complemento clave para una formación académica moderna"
+        ],
+        "highlight": "Una educación con visión universal y proyección internacional"
+      },
+      {
+        "title": "Clubes y Extracurriculares",
+        "type": "image",
+        "image": "/assets/images/services/clubes.jpg",
+        "description": [
+          "Actividades complementarias para fortalecer talentos e intereses",
+          "Espacios deportivos, artísticos, culturales y formativos",
+          "Promoción del trabajo en equipo y la participación activa",
+          "Desarrollo de disciplina, creatividad y liderazgo",
+          "Experiencias que enriquecen la vida escolar",
+          "Formación integral más allá del aula tradicional"
+        ],
+        "highlight": "Talentos en acción para una formación completa"
+      },
+      {
+        "title": "Giras Estudiantiles",
+        "type": "image",
+        "image": "/assets/images/services/giras.jpg",
+        "description": [
+          "Giras locales, nacionales e internacionales como experiencias educativas",
+          "Aprendizaje vivencial conectado con la realidad y el entorno",
+          "Fortalecimiento de autonomía, responsabilidad y convivencia",
+          "Actividades planificadas con enfoque académico y cultural",
+          "Oportunidades para ampliar la visión del mundo",
+          "Experiencias memorables que complementan la formación integral"
+        ],
+        "highlight": "Aprender también es explorar, convivir y descubrir"
+      }
+    ]
+  },
+  "education": {
+    "exportName": "educationEntries",
+    "items": [
+      {
+        "title": "Misión Institucional",
+        "date": "Formación integral",
+        "details": [
+          "Brindar a los estudiantes una formación académica integral",
+          "Acompañar la construcción de su proyecto de vida",
+          "Fortalecer el conocimiento y el dominio personal",
+          "Promover seguridad, autoestima y responsabilidad",
+          "Fomentar solidaridad, dignidad y sentido de trascendencia",
+          "Formar estudiantes con visión universal y compromiso humano"
+        ],
+        "image": "/assets/images/education/certificado.jpg"
+      },
+      {
+        "title": "Visión Institucional",
+        "date": "Liderazgo educativo",
+        "details": [
+          "Ser una institución líder en el quehacer educativo",
+          "Cumplir con seriedad la oferta académica institucional",
+          "Potencializar el liderazgo y prestigio alcanzado",
+          "Promover proyectos académicos, ambientales y culturales",
+          "Impulsar actividades deportivas, sociales y familiares",
+          "Aportar al desarrollo educativo y social del país"
+        ]
+      },
+      {
+        "title": "Filosofía Educativa",
+        "date": "Valores y convivencia",
+        "details": [
+          "Formar seres humanos críticos, reflexivos y creativos",
+          "Impulsar estudiantes innovadores, responsables y solidarios",
+          "Promover justicia, inclusión y sensibilidad social",
+          "Integrar ciencia, arte, cultura y deporte",
+          "Fomentar valores para una convivencia armónica",
+          "Desarrollar conciencia de derechos, obligaciones y responsabilidades"
+        ]
+      },
+      {
+        "title": "Metodología Escuela Nueva",
+        "date": "Aprendizaje activo",
+        "details": [
+          "Promover aprendizaje activo mediante experiencia y descubrimiento",
+          "Fomentar la participación del estudiante en su proceso educativo",
+          "Desarrollar autonomía, libertad y responsabilidad",
+          "Atender las necesidades individuales de cada estudiante",
+          "Fortalecer habilidades sociales, emocionales y cognitivas",
+          "Impulsar pensamiento crítico, creatividad y trabajo colaborativo"
+        ]
+      },
+      {
+        "title": "Pilares Institucionales",
+        "date": "Excelencia e inclusión",
+        "details": [
+          "Excelencia académica para preparar estudiantes para la vida",
+          "Inclusión y equidad en un ambiente de respeto",
+          "Bienestar estudiantil con apoyo emocional y académico",
+          "Servicio comunitario mediante programas y actividades",
+          "Participación activa de la comunidad educativa",
+          "Compromiso permanente con la formación integral"
+        ]
+      },
+      {
+        "title": "Datos Institucionales",
+        "date": "Información oficial",
+        "details": [
+          "Código AMIE: 10H00626",
+          "Zona 1, Distrito 10D01 Ibarra Pimampiro San Miguel de Urcuquí",
+          "Provincia de Imbabura, cantón Ibarra, parroquia El Sagrario",
+          "Sostenimiento particular y sistema educativo intercultural",
+          "Modalidad presencial, jornada matutina",
+          "Régimen Sierra Amazonía"
+        ]
+      },
+      {
+        "title": "Autorización de Marca",
+        "date": "SENADI y propiedad intelectual",
+        "details": [
+          "Marca internacional Los Alpes autorizada para tarjeta digital 2026-2027",
+          "Registro SENADI-2021-89327",
+          "Propiedad Intelectual No. 704",
+          "Registro del signo Unidad Educativa Particular Los Alpes",
+          "Protección de servicios de la Clase Internacional No. 41",
+          "Información institucional respaldada para uso en la tarjeta digital"
+        ]
+      },
+      {
+        "title": "Costos Autorizados 2026 - 2027",
+        "date": "Resolución institucional",
+        "details": [
+          "Resolución Nro. MINEDEC-CZ1-10D01-2026-0014-R",
+          "Resolución emitida en Ibarra, 17 de abril de 2026",
+          "Matrícula autorizada: $52.13",
+          "Pensión autorizada: $83.40",
+          "Valores correspondientes al periodo educativo 2026 - 2027",
+          "Información incluida según autorización del cliente"
+        ]
+      }
+    ]
+  },
+  "slides": {
+    "exportName": "slidesData",
+    "items": [
+      {
+        "image": "/assets/images/slides/slide1.jpg",
+        "title": "Formación Integral con Valores"
+      },
+      {
+        "image": "/assets/images/slides/slide2.jpg",
+        "title": "Metodología Escuela Nueva"
+      },
+      {
+        "image": "/assets/images/slides/slide3.jpg",
+        "title": "Inglés Intensivo en Todos los Niveles"
+      },
+      {
+        "image": "/assets/images/slides/slide4.jpg",
+        "title": "Actividades Deportivas, Artísticas y Culturales"
+      },
+      {
+        "image": "/assets/images/slides/slide5.jpg",
+        "title": "Alpinos de Corazón Siempre en Acción"
+      }
+    ]
+  },
+  "gallery": {
+    "exportName": "galleryData",
+    "items": [
+      {
+        "image": "/assets/images/gallery/img1.jpg",
+        "title": "Instalaciones Los Alpes"
+      },
+      {
+        "image": "/assets/images/gallery/img2.jpg",
+        "title": "Actividades Académicas"
+      },
+      {
+        "image": "/assets/images/gallery/img3.jpg",
+        "title": "Clubes y Extracurriculares"
+      },
+      {
+        "image": "/assets/images/gallery/img4.jpg",
+        "title": "Giras Estudiantiles"
+      },
+      {
+        "image": "/assets/images/gallery/img5.jpg",
+        "title": "Comunidad Educativa"
+      }
+    ]
+  },
+  "banks": {
+    "exportName": "banksData",
+    "items": []
+  },
+  "testimonials": {
+    "exportName": "testimonialsData",
+    "items": [
+      {
+        "image": "/assets/images/testimonials/test1.jpg",
+        "name": "Padre de familia",
+        "title": "Representante",
+        "message": "Los Alpes brinda un ambiente cercano, seguro y comprometido con la formación integral de nuestros hijos.",
+        "category": "Comunidad educativa"
+      },
+      {
+        "image": "/assets/images/testimonials/test2.jpg",
+        "name": "Madre de familia",
+        "title": "Representante",
+        "message": "Valoramos el acompañamiento, la comunicación y la formación en valores que reciben los estudiantes.",
+        "category": "Comunidad educativa"
+      },
+      {
+        "image": "/assets/images/testimonials/test3.jpg",
+        "name": "Comunidad educativa",
+        "title": "Los Alpes",
+        "message": "Ser alpinos significa aprender, participar y crecer con responsabilidad, alegría y sentido de comunidad.",
+        "category": "Institucional"
+      }
+    ]
+  },
+  "theme": {
+    "font": {
+      "name": "Poppins",
+      "import": "Poppins",
+      "provider": "next/font/google",
+      "subsets": [
+        "latin"
+      ],
+      "display": "swap",
+      "weight": [
+        "400",
+        "500",
+        "600",
+        "700"
+      ],
+      "tailwindPrimary": [
+        "Poppins",
+        "sans-serif"
+      ],
+      "tailwindSecondary": [
+        "Poppins",
+        "sans-serif"
+      ]
+    },
+    "colors": {
+      "primary": "#005B8F",
+      "primary-light": "#2E8BC0",
+      "secondary": "#6DBB45",
+      "accent": "#F4F9F1",
+      "light": "#FFFFFF",
+      "dark": "#003A5D",
+      "dark-light": "#064B73"
+    },
+    "daisyui": {
+      "primary": "#005B8F",
+      "secondary": "#6DBB45",
+      "accent": "#F4F9F1",
+      "neutral": "#064B73",
+      "base-100": "#FFFFFF",
+      "base-content": "#003A5D"
+    }
+  },
+  "seo": {
+    "title": "Unidad Educativa Particular Los Alpes | Institución Educativa en Ibarra",
+    "description": "Unidad Educativa Particular Los Alpes en Ibarra. Formación integral con valores, Escuela Nueva, inglés intensivo, actividades extracurriculares y acompañamiento educativo.",
+    "keywords": "Los Alpes, Unidad Educativa Particular Los Alpes, educación en Ibarra, escuela en Ibarra, educación inicial, educación básica, inglés intensivo, Escuela Nueva, colegios Ibarra",
+    "authors": [
+      {
+        "name": "Unidad Educativa Particular Los Alpes"
+      }
+    ],
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Unidad Educativa Particular Los Alpes",
+      "description": "Formación integral con valores, metodologías activas, inglés intensivo y acompañamiento psicopedagógico en Ibarra.",
+      "url": "https://losalpes.anvetcard.com",
+      "images": [
+        {
+          "url": "https://losalpes.anvetcard.com/assets/images/shared.png",
+          "alt": "Unidad Educativa Particular Los Alpes",
+          "width": 1200,
+          "height": 630
+        }
+      ],
+      "type": "website"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Unidad Educativa Particular Los Alpes",
+      "description": "Alpinos de corazón, porque siempre estamos en acción.",
+      "images": [
+        "https://losalpes.anvetcard.com/assets/images/shared.png"
+      ]
+    },
+    "icons": {
+      "icon": "/assets/icons/favicon.ico",
+      "shortcut": "/assets/icons/favicon.ico",
+      "apple": "/assets/icons/favicon.ico"
+    },
+    "manifest": "/site.webmanifest"
+  },
+  "layout": {
+    "language": "es",
+    "bodyClassName": "min-h-screen flex flex-col bg-primary text-light",
+    "navbar": {
+      "bgColor": "bg-light",
+      "textColor": "text-primary",
+      "borderColor": "border-secondary",
+      "logoSrc": "/assets/images/logo.png",
+      "linkTextSize": "text-size-2",
+      "navTextSize": "text-size-4",
+      "mobileMenuBg": "bg-primary",
+      "mobileMenuTextColor": "text-light",
+      "mobileIconColor": "text-light",
+      "mobileIconSize": "w-10 h-10",
+      "menuItems": [
+        {
+          "label": "Inicio",
+          "href": "#inicio"
+        },
+        {
+          "label": "Oferta",
+          "href": "#services"
+        },
+        {
+          "label": "Institución",
+          "href": "#beneficios"
+        }
+      ]
+    },
+    "footer": {
+      "bgColor": "bg-gradient-accent",
+      "bgSecondColor": "bg-dark",
+      "textColor": "text-dark font-semibold",
+      "borderColor": "border-secondary",
+      "footerLogo": "/assets/images/logo.png",
+      "copyrightText": "© 2026 Anvetcorp SAS. Todos los derechos reservados.",
+      "copyrightColor": "text-light",
+      "copyrightSize": "text-size-2",
+      "linkTextSize": "text-size-1",
+      "footerLinks": [
+        {
+          "label": "Inicio",
+          "href": "#inicio"
+        },
+        {
+          "label": "Oferta",
+          "href": "#services"
+        },
+        {
+          "label": "Institución",
+          "href": "#beneficios"
+        }
+      ]
+    }
+  },
+  "page": {
+    "mainClassName": "min-h-screen flex flex-col bg-gradient-light",
+    "sections": {
+      "profile": {
+        "id": "inicio",
+        "className": "w-full bg-gradient-primary text-light",
+        "layoutOptions": {
+          "bgColor": "bg-transparent",
+          "textColor": "text-light",
+          "borderColor": "border-secondary",
+          "nameSize": "text-size-7 sm:text-size-9",
+          "titleSize": "text-size-3 sm:text-size-4",
+          "descriptionSize": "text-size-2 sm:text-size-3"
+        },
+        "imageOptions": {
+          "width": 300,
+          "height": 300,
+          "size": "w-[300px] h-[320px] sm:w-[440px] sm:h-[460px]",
+          "rounded": "rounded-xl",
+          "shadow": "shadow-lg shadow-secondary"
+        },
+        "animationOptions": {
+          "duration": 0.8
+        },
+        "buttonOptions": {
+          "type": "btn-rounded",
+          "bgColor": "bg-secondary shadow-md shadow-dark",
+          "textColor": "text-dark",
+          "textSize": "text-size-2 sm:text-size-3",
+          "saveLabel": "Guardar Contacto",
+          "whatsappLabel1": "Admisiones",
+          "whatsappLabel2": "Información",
+          "vcfLink": "/assets/vcards/losalpes.vcf",
+          "whatsappMessage1": "Hola, deseo recibir información sobre admisiones en la Unidad Educativa Particular Los Alpes.",
+          "whatsappMessage2": "Hola, deseo recibir información sobre la oferta académica de Los Alpes.",
+          "shareLabel": "Compartir Tarjeta",
+          "shareMessage": "Te comparto la tarjeta digital de la Unidad Educativa Particular Los Alpes",
+          "shareUrl": "https://losalpes.anvetcard.com"
+        },
+        "useSliderAsProfile": false,
+        "profileSliderItems": []
+      },
+      "contactMethods": {
+        "variant": "with-text",
+        "layoutOptions": {
+          "bgColor": "bg-transparent",
+          "gap": "gap-4",
+          "padding": "pt-spacing-4 pb-spacing-2"
+        },
+        "buttonOptions": {
+          "buttonType": "btn-rounded",
+          "bgColor": "bg-secondary shadow-md shadow-dark",
+          "textColor": "text-dark",
+          "textSize": "text-size-2",
+          "iconSize": "w-9 h-9 sm:w-12 sm:h-12"
+        },
+        "modalOptions": {
+          "modalBgColor": "bg-light",
+          "modalTextColor": "text-dark",
+          "modalTextSize": "text-base",
+          "modalTitle": "Ubicación",
+          "modalButtonText": "Cerrar",
+          "animationDuration": 0.5
+        }
+      },
+      "socialMediaLinks": {
+        "variant": "icon-only",
+        "layoutOptions": {
+          "layout": "row",
+          "gap": "gap-2",
+          "componentBgColor": "bg-transparent",
+          "padding": "p-4 pb-spacing-3"
+        },
+        "buttonOptions": {
+          "buttonType": "btn-rounded",
+          "bgColor": "bg-secondary shadow-md shadow-dark",
+          "hoverColor": "hover:bg-primary hover:text-light",
+          "iconSize": "w-9 h-9 sm:w-12 sm:h-12"
+        },
+        "animate": true
+      },
+      "educationExperience": {
+        "id": "beneficios",
+        "className": "bg-gradient-reverse",
+        "componentTitle": "Institución Los Alpes",
+        "titleOptions": {
+          "text": "Formación Integral, Valores y Excelencia",
+          "color": "text-primary",
+          "size": "text-size-5 sm:text-size-7"
+        },
+        "blockOptions": {
+          "gap": "gap-6",
+          "bgColor": "bg-transparent"
+        },
+        "accordionOptions": {
+          "bgColor": "bg-light",
+          "borderColor": "border border-gray-300",
+          "contentBgColor": "bg-gradient-secondary"
+        },
+        "textOptions": {
+          "titleColor": "text-primary",
+          "titleSize": "text-size-2 sm:text-3",
+          "detailColor": "text-light",
+          "detailSize": "text-size-1 sm:text-2"
+        },
+        "behaviorOptions": {
+          "useBulletPoints": true,
+          "animate": true
+        }
+      },
+      "galleryWithModal": {
+        "id": "services",
+        "className": "bg-gradient-subtle",
+        "whatsappNumber": "593991655480",
+        "titleOptions": {
+          "text": "Oferta Académica",
+          "color": "text-light",
+          "size": "text-size-5 sm:text-size-7",
+          "subtitle": "Acompañamos cada etapa educativa con metodologías activas, valores, inglés intensivo y formación integral.",
+          "subtitleColor": "text-light",
+          "subtitleSize": "text-size-2 sm:text-size-3",
+          "description": "Haz clic en cada opción para más información.",
+          "descriptionColor": "text-secondary",
+          "descriptionSize": "text-size-1 sm:text-size-2"
+        },
+        "galleryOptions": {
+          "bgColor": "bg-transparent",
+          "itemBg": "bg-light shadow-lg shadow-dark",
+          "titleColor": "text-light",
+          "titleSize": "text-size-2 sm:text-3"
+        },
+        "modalOptions": {
+          "bgColor": "bg-gradient-vivid",
+          "titleColor": "text-dark",
+          "titleSize": "text-size-4 sm:text-size-5",
+          "descriptionColor": "text-light",
+          "descriptionSize": "text-base sm:text-lg",
+          "highlightColor": "text-secondary",
+          "highlightSize": "text-size-4 sm:text-size-5",
+          "aspectRatio": "4/3"
+        },
+        "buttonOptions": {
+          "text": "Consultar por WhatsApp",
+          "type": "btn-rounded",
+          "size": "text-base sm:text-lg",
+          "bgColor": "bg-secondary",
+          "textColor": "text-dark",
+          "hoverColor": "hover:bg-primary hover:text-light"
+        }
+      },
+      "slider": {
+        "className": "bg-light",
+        "titleOptions": {
+          "text": "Alpinos de corazón, porque siempre estamos en acción",
+          "color": "text-primary",
+          "size": "text-size-5 sm:text-size-7",
+          "weight": "font-semibold"
+        },
+        "carouselOptions": {
+          "bgColor": "bg-transparent",
+          "borderColor": "border border-light",
+          "borderRadius": "rounded-xl",
+          "shadow": "shadow-xl",
+          "imageSize": "w-3/4 sm:w-1/2",
+          "gap": "gap-6"
+        },
+        "buttonOptions": {
+          "bgColor": "bg-primary",
+          "textColor": "text-light",
+          "hoverColor": "hover:bg-secondary hover:text-dark",
+          "activeBgColor": "bg-secondary",
+          "activeTextColor": "text-dark"
+        },
+        "behaviorOptions": {
+          "animationSpeed": 1,
+          "loop": true,
+          "autoplay": true,
+          "autoplaySpeed": 4000,
+          "showIndicators": false
+        }
+      },
+      "qrDisplay": {
+        "titleOptions": {
+          "text": "Escanea y conoce Los Alpes",
+          "color": "text-light",
+          "size": "text-size-4 sm:text-size-5",
+          "weight": "font-semibold"
+        },
+        "qrOptions": {
+          "image": "/assets/images/qrcode.png",
+          "size": "w-52 h-52",
+          "alt": "Código QR Unidad Educativa Particular Los Alpes",
+          "borderColor": "border border-secondary",
+          "borderRadius": "rounded-sm",
+          "shadow": "shadow-lg shadow-secondary",
+          "bgColor": "bg-gradient-secondary",
+          "gap": "gap-6"
+        }
+      },
+      "callToAction": {
+        "className": "bg-gradient-dark",
+        "titleOptions": {
+          "text": "Solicita información para admisiones",
+          "color": "text-light",
+          "size": "text-3xl sm:text-4xl",
+          "weight": "font-extrabold"
+        },
+        "buttonOptions": {
+          "text": "Contáctanos por WhatsApp",
+          "phoneNumber": "+593991655480",
+          "type": "btn-rounded",
+          "bgColor": "bg-secondary",
+          "textColor": "text-dark",
+          "hoverColor": "hover:bg-primary hover:text-light",
+          "borderColor": "border border-transparent",
+          "textSize": "text-lg sm:text-xl"
+        },
+        "layoutOptions": {
+          "bgColor": "bg-transparent",
+          "borderColor": "border-none",
+          "borderRadius": "rounded-xl",
+          "shadow": "shadow-xl",
+          "backgroundImage": "/assets/images/cta-back.jpg"
+        }
+      }
+    }
+  },
+  "vcf": {
+    "fileName": "losalpes.vcf",
+    "path": "/assets/vcards/losalpes.vcf",
+    "version": "3.0",
+    "fn": "Unidad Educativa Particular Los Alpes",
+    "org": "Unidad Educativa Particular Los Alpes",
+    "title": "Institución Educativa Particular",
+    "telWorkVoice": "+593991655480",
+    "telCellWhatsapp": "+593991655480",
+    "email": "eplosalpes@losalpes.edu.ec",
+    "address": "Juan José Páez y Virginia Pérez, Ibarra, Imbabura, Ecuador",
+    "url": "https://losalpes.anvetcard.com",
+    "note": "Alpinos de corazón, porque siempre estamos en acción. Sitio web institucional: https://losalpes.edu.ec/"
+  },
+  "manifest": {
+    "name": "Unidad Educativa Particular Los Alpes",
+    "short_name": "Los Alpes",
+    "start_url": "https://losalpes.anvetcard.com",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#005B8F",
+    "icons": [
+      {
+        "src": "/assets/icons/favicon.ico",
+        "sizes": "64x64 32x32 24x24 16x16",
+        "type": "image/x-icon"
+      },
+      {
+        "src": "/assets/images/logo.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/assets/images/logo.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  },
+  "gradients": {
+    "bg-gradient-primary": "bg-gradient-to-b from-primary via-primary-light to-dark",
+    "bg-gradient-secondary": "bg-gradient-to-tr from-dark to-primary",
+    "bg-gradient-modal": "bg-gradient-to-br from-secondary to-accent",
+    "bg-gradient-accent": "bg-gradient-to-l from-secondary via-accent to-light",
+    "bg-gradient-dark": "bg-gradient-to-tr from-dark to-dark-light",
+    "bg-gradient-light": "bg-gradient-to-tl from-accent to-light",
+    "bg-gradient-reverse": "bg-gradient-to-t from-accent to-light",
+    "bg-gradient-contrast": "bg-gradient-to-br from-secondary to-primary-light",
+    "bg-gradient-vivid": "bg-gradient-to-b from-primary to-primary-light",
+    "bg-gradient-subtle": "bg-gradient-to-br from-primary to-dark",
+    "bg-gradient-deep": "bg-gradient-to-l from-dark to-secondary"
+  },
+  "assets": {
+    "standardRoutes": {
+      "logo": "/assets/images/logo.png",
+      "profile": "/assets/images/profile/profile.jpg",
+      "shared": "/assets/images/shared.png",
+      "qr": "/assets/images/qrcode.png",
+      "vcf": "/assets/vcards/losalpes.vcf"
+    },
+    "slides": [
+      "/assets/images/slides/slide1.jpg",
+      "/assets/images/slides/slide2.jpg",
+      "/assets/images/slides/slide3.jpg",
+      "/assets/images/slides/slide4.jpg",
+      "/assets/images/slides/slide5.jpg"
+    ],
+    "gallery": [
+      "/assets/images/gallery/img1.jpg",
+      "/assets/images/gallery/img2.jpg",
+      "/assets/images/gallery/img3.jpg",
+      "/assets/images/gallery/img4.jpg",
+      "/assets/images/gallery/img5.jpg"
+    ],
+    "services": [
+      "/assets/images/services/estimulacion.jpg",
+      "/assets/images/services/inicial.jpg",
+      "/assets/images/services/basica.jpg",
+      "/assets/images/services/ingles.jpg",
+      "/assets/images/services/clubes.jpg",
+      "/assets/images/services/giras.jpg"
+    ],
+    "testimonials": [
+      "/assets/images/testimonials/test1.jpg",
+      "/assets/images/testimonials/test2.jpg",
+      "/assets/images/testimonials/test3.jpg"
+    ],
+    "cta": "/assets/images/cta-back.jpg",
+    "received": [
+      "Logo institucional Los Alpes",
+      "Fotografías enviadas por WhatsApp"
+    ],
+    "manualLater": [
+      "QR final en /assets/images/qrcode.png"
+    ]
+  },
+  "imagePrompts": {
+    "profile": "Usar el logo institucional de Unidad Educativa Particular Los Alpes como imagen principal, optimizado en formato cuadrado, fondo limpio, alta resolución, manteniendo colores originales de la marca.",
+    "shared": "Usar el logo institucional de Unidad Educativa Particular Los Alpes como imagen compartida para Open Graph, composición centrada, fondo limpio, formato 1200x630, manteniendo legibilidad y colores originales.",
+    "slides": [
+      {
+        "file": "/assets/images/slides/slide1.jpg",
+        "prompt": "Fotografía institucional de estudiantes en un ambiente educativo cálido y seguro, representando formación integral con valores, estilo profesional, colores azul, verde y blanco, luz natural."
+      },
+      {
+        "file": "/assets/images/slides/slide2.jpg",
+        "prompt": "Escena educativa con niños participando activamente en clase, metodología Escuela Nueva, trabajo colaborativo, ambiente alegre y ordenado, estilo fotografía escolar profesional."
+      },
+      {
+        "file": "/assets/images/slides/slide3.jpg",
+        "prompt": "Estudiantes aprendiendo inglés en aula moderna, expresión oral, participación activa, ambiente escolar positivo, estilo institucional, colores de marca azul y verde."
+      },
+      {
+        "file": "/assets/images/slides/slide4.jpg",
+        "prompt": "Actividades deportivas, artísticas y culturales en institución educativa, estudiantes participando con entusiasmo, enfoque de formación integral, fotografía documental profesional."
+      },
+      {
+        "file": "/assets/images/slides/slide5.jpg",
+        "prompt": "Comunidad educativa Los Alpes reunida en ambiente escolar positivo, estudiantes y docentes en acción, sensación de pertenencia, energía y valores institucionales."
+      }
+    ],
+    "services": [
+      {
+        "file": "/assets/images/services/estimulacion.jpg",
+        "prompt": "Ambiente de estimulación temprana para niños pequeños, actividades motrices y sensoriales, aula segura y colorida, estilo educativo profesional."
+      },
+      {
+        "file": "/assets/images/services/inicial.jpg",
+        "prompt": "Niños de educación inicial aprendiendo mediante juego guiado, docentes acompañando con calidez, aula organizada y alegre, fotografía institucional."
+      },
+      {
+        "file": "/assets/images/services/basica.jpg",
+        "prompt": "Estudiantes de educación básica trabajando en equipo, aprendizaje activo, pensamiento crítico y participación, ambiente escolar moderno."
+      },
+      {
+        "file": "/assets/images/services/ingles.jpg",
+        "prompt": "Clase de inglés para niños y adolescentes, interacción oral, materiales educativos, ambiente dinámico y positivo, estilo fotografía escolar."
+      },
+      {
+        "file": "/assets/images/services/clubes.jpg",
+        "prompt": "Estudiantes participando en clubes extracurriculares, actividades deportivas, artísticas y culturales, energía positiva, formación integral."
+      },
+      {
+        "file": "/assets/images/services/giras.jpg",
+        "prompt": "Grupo de estudiantes en gira educativa, aprendizaje vivencial, convivencia, exploración cultural y académica, fotografía profesional natural."
+      }
+    ]
+  },
+  "report": {
+    "instanceName": "Unidad Educativa Particular Los Alpes",
+    "slug": "losalpes",
+    "officialUrl": "https://losalpes.anvetcard.com",
+    "generatedFiles": [
+      "profile.js",
+      "contact.js",
+      "socialLinks.js",
+      "products.js",
+      "education.js",
+      "slides.js",
+      "gallery.js",
+      "banks.js",
+      "testimonial.js",
+      "layout.js",
+      "page.js",
+      "tailwind.config.js",
+      "globals.css",
+      "losalpes.vcf",
+      "site.webmanifest"
+    ],
+    "palette": {
+      "primary": "#005B8F",
+      "primary-light": "#2E8BC0",
+      "secondary": "#6DBB45",
+      "accent": "#F4F9F1",
+      "light": "#FFFFFF",
+      "dark": "#003A5D",
+      "dark-light": "#064B73"
+    },
+    "font": "Poppins",
+    "gradientsUsed": [
+      "bg-gradient-primary",
+      "bg-gradient-secondary",
+      "bg-gradient-modal",
+      "bg-gradient-accent",
+      "bg-gradient-dark",
+      "bg-gradient-light",
+      "bg-gradient-reverse",
+      "bg-gradient-contrast",
+      "bg-gradient-vivid",
+      "bg-gradient-subtle",
+      "bg-gradient-deep"
+    ],
+    "assetsNeeded": [
+      "/assets/images/logo.png",
+      "/assets/images/profile/profile.jpg",
+      "/assets/images/shared.png",
+      "/assets/images/qrcode.png",
+      "/assets/vcards/losalpes.vcf",
+      "/assets/images/slides/slide1.jpg",
+      "/assets/images/slides/slide2.jpg",
+      "/assets/images/slides/slide3.jpg",
+      "/assets/images/slides/slide4.jpg",
+      "/assets/images/slides/slide5.jpg",
+      "/assets/images/gallery/img1.jpg",
+      "/assets/images/gallery/img2.jpg",
+      "/assets/images/gallery/img3.jpg",
+      "/assets/images/gallery/img4.jpg",
+      "/assets/images/gallery/img5.jpg",
+      "/assets/images/services/estimulacion.jpg",
+      "/assets/images/services/inicial.jpg",
+      "/assets/images/services/basica.jpg",
+      "/assets/images/services/ingles.jpg",
+      "/assets/images/services/clubes.jpg",
+      "/assets/images/services/giras.jpg",
+      "/assets/images/testimonials/test1.jpg",
+      "/assets/images/testimonials/test2.jpg",
+      "/assets/images/testimonials/test3.jpg",
+      "/assets/images/cta-back.jpg"
+    ],
+    "assetsReceived": [
+      "Logo institucional Los Alpes",
+      "Fotografías enviadas por WhatsApp"
+    ],
+    "assetsPending": [
+      "QR final generado manualmente posteriormente"
+    ],
+    "pendingData": [],
+    "checklistBeforeBuild": [
+      "Verificar que el logo esté copiado como /assets/images/logo.png",
+      "Verificar que /assets/images/profile/profile.jpg sea el mismo logo institucional",
+      "Verificar que /assets/images/shared.png sea el mismo logo institucional",
+      "Verificar que /assets/images/qrcode.png exista cuando se genere manualmente",
+      "Verificar que /assets/vcards/losalpes.vcf exista",
+      "Confirmar que no se incluya Instagram en socialLinks",
+      "Confirmar que los enlaces wa.me usen formato internacional 593",
+      "Confirmar que el teléfono visible se mantenga en formato local",
+      "Confirmar que products tenga mínimo 5 items",
+      "Confirmar que education tenga mínimo 5 items",
+      "Confirmar que slides tenga mínimo 5 items",
+      "Confirmar que gallery tenga mínimo 5 items",
+      "Confirmar que testimonials tenga mínimo 3 items"
+    ],
+    "observations": [
+      "El QR será generado manualmente posteriormente.",
+      "No se incluyen advertencias por organización de fotos porque las imágenes ya fueron enviadas por WhatsApp y serán organizadas manualmente.",
+      "Los costos de matrícula y pensión fueron autorizados para incluirse.",
+      "Los datos SENADI, propiedad intelectual, código AMIE, resolución, costos autorizados y datos institucionales están incluidos dentro de education."
+    ]
+  }
+}
